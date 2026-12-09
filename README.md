@@ -56,7 +56,7 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1041" height="496" alt="Screenshot 2026-12-09 095852" src="https://github.com/user-attachments/assets/7e9bccad-d685-4e04-9c96-b9e9bcadebc5" />
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -66,19 +66,22 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+<img width="1031" height="487" alt="Screenshot 2026-12-09 100002" src="https://github.com/user-attachments/assets/f6f47856-2bf3-4301-94f4-d6856cd0dc05" />
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
+<img width="302" height="298" alt="Screenshot 2026-12-09 100046" src="https://github.com/user-attachments/assets/c3cb40dc-7d36-4623-a9a3-f09bfadec9bb" />
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
 ## TABULATION
+<img width="221" height="231" alt="image" src="https://github.com/user-attachments/assets/d54b1a34-8fc3-400c-88c4-ddf316d3a708" />
 
 ### A. Open circuit test
+
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
@@ -114,13 +117,14 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="595" height="327" alt="Screenshot 2026-12-09 100327" src="https://github.com/user-attachments/assets/7d001c64-20bb-447b-9dbe-6b645467edd8" />
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="997" height="341" alt="Screenshot 2026-12-09 100410" src="https://github.com/user-attachments/assets/5571c3bb-03ce-4247-8a75-835ebfcbae80" />
+
 
 **Figure 5:** Load characteristics
 
